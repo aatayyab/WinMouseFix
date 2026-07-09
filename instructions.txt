@@ -1,0 +1,935 @@
+# Launch WinMouseFix on GitHub — complete click-by-click guide
+
+Use this corrected package. I verified that its release ZIP contains the real compiled `WinMouseFix.exe`:
+
+[Download WinMouseFix GitHub package with compiled EXE](sandbox:/mnt/data/WinMouseFix_GitHub_Ready_aatayyab_WITH_COMPILED_EXE.zip)
+
+You only need your browser and GitHub account. You do not need Git, VS Code, or PowerShell for publishing.
+
+---
+
+# Part 1 — Extract the package
+
+## Step 1: Locate the downloaded ZIP
+
+Open your **Downloads** folder and find:
+
+```text
+WinMouseFix_GitHub_Ready_aatayyab_WITH_COMPILED_EXE.zip
+```
+
+## Step 2: Extract it
+
+1. Right-click the ZIP.
+2. Select **Extract All**.
+3. Choose your Desktop or another easy location.
+4. Click **Extract**.
+
+Open the extracted folder.
+
+You should see:
+
+```text
+src
+docs
+brochure
+release-upload
+
+README.md
+LICENSE
+CONTRIBUTING.md
+GITHUB-LAUNCH-INSTRUCTIONS.txt
+
+BUILD-X64-FRAMEWORK-DEPENDENT.cmd
+CHECK-DOTNET-8-DESKTOP-RUNTIME.cmd
+DOWNLOAD-DOTNET-8-DESKTOP-RUNTIME.url
+USER-INSTALLATION-GUIDE.txt
+```
+
+## Step 3: Confirm the compiled application package
+
+Open:
+
+```text
+release-upload
+```
+
+You should see:
+
+```text
+WinMouseFix-1.0.1-x64.zip
+```
+
+That inner ZIP contains:
+
+```text
+WinMouseFix.exe
+CHECK-DOTNET-8-DESKTOP-RUNTIME.cmd
+DOWNLOAD-DOTNET-8-DESKTOP-RUNTIME.url
+USER-INSTALLATION-GUIDE.txt
+SHA256.txt
+```
+
+Do not extract this inner release ZIP before uploading it to GitHub Releases. Users should download it as one package.
+
+---
+
+# Part 2 — Create your GitHub repository
+
+## Step 4: Sign in
+
+Open GitHub and sign in using your account:
+
+```text
+aatayyab
+```
+
+## Step 5: Create a new repository
+
+At the upper-right corner of GitHub:
+
+1. Click the **+** button.
+2. Click **New repository**.
+
+This is GitHub’s standard current route for creating a repository. ([GitHub Docs][1])
+
+## Step 6: Enter the repository details
+
+Set the fields exactly like this:
+
+### Owner
+
+```text
+aatayyab
+```
+
+### Repository name
+
+```text
+WinMouseFix
+```
+
+### Description
+
+```text
+A Windows utility that corrects reversed mouse movement on a selected device without affecting other mice or touchpads.
+```
+
+### Visibility
+
+Select:
+
+```text
+Public
+```
+
+### Leave these options unchecked
+
+Do not select:
+
+```text
+Add a README file
+Add .gitignore
+Choose a license
+```
+
+Your prepared package already contains those files.
+
+Your screen should approximately show:
+
+```text
+Owner:             aatayyab
+Repository name:   WinMouseFix
+Description:       A Windows utility that corrects reversed mouse movement...
+Visibility:        Public
+
+[ ] Add a README file
+[ ] Add .gitignore
+License: None
+```
+
+## Step 7: Create the repository
+
+Click:
+
+```text
+Create repository
+```
+
+Your repository address will be:
+
+```text
+https://github.com/aatayyab/WinMouseFix
+```
+
+---
+
+# Part 3 — Upload the project
+
+## Step 8: Open GitHub’s file uploader
+
+On the empty repository page, click:
+
+```text
+uploading an existing file
+```
+
+When the repository page instead shows an **Add file** button, choose:
+
+```text
+Add file
+→ Upload files
+```
+
+GitHub permits files and folders to be dragged into this upload page. ([GitHub Docs][2])
+
+## Step 9: Open the extracted package folder
+
+On your computer, open:
+
+```text
+WinMouseFix_GitHub_Ready_aatayyab_WITH_COMPILED_EXE
+```
+
+Keep this folder and the GitHub upload page visible.
+
+## Step 10: Select the package contents
+
+Inside the extracted folder:
+
+1. Press `Ctrl + A`.
+2. Drag everything into the GitHub upload area.
+
+Upload the **contents of the folder**, not the outer downloaded ZIP.
+
+Important folders should include:
+
+```text
+src
+docs
+brochure
+release-upload
+```
+
+Important files should include:
+
+```text
+README.md
+LICENSE
+CONTRIBUTING.md
+.gitignore
+```
+
+## Step 11: Wait for uploading to finish
+
+Do not close the page.
+
+GitHub should show paths such as:
+
+```text
+src/Program.cs
+src/WinMouseFix.csproj
+
+docs/index.html
+docs/styles.css
+docs/script.js
+
+brochure/WinMouseFix-One-Page-Brochure.png
+
+release-upload/WinMouseFix-1.0.1-x64.zip
+```
+
+## Step 12: Commit the files
+
+At the bottom, enter this commit message:
+
+```text
+Initial WinMouseFix release
+```
+
+Select:
+
+```text
+Commit directly to the main branch
+```
+
+Then click:
+
+```text
+Commit changes
+```
+
+GitHub’s browser-upload process saves the uploaded files by committing them to the selected branch. ([GitHub Docs][3])
+
+## Step 13: Confirm the repository
+
+After the upload finishes, the repository homepage should show:
+
+```text
+brochure
+docs
+release-upload
+src
+```
+
+The README should appear below the file list.
+
+---
+
+# Part 4 — Turn on the public website
+
+The website is already prepared inside:
+
+```text
+docs
+```
+
+GitHub Pages can publish directly from the `/docs` folder of your `main` branch. ([GitHub Docs][4])
+
+## Step 14: Open repository settings
+
+At the top of your repository, click:
+
+```text
+Settings
+```
+
+When **Settings** is hidden, open the repository’s extra menu and select it.
+
+## Step 15: Open Pages settings
+
+In the left sidebar, find **Code and automation**, then click:
+
+```text
+Pages
+```
+
+## Step 16: Select the website source
+
+Under:
+
+```text
+Build and deployment
+```
+
+Set:
+
+### Source
+
+```text
+Deploy from a branch
+```
+
+### Branch
+
+```text
+main
+```
+
+### Folder
+
+```text
+/docs
+```
+
+Then click:
+
+```text
+Save
+```
+
+The final configuration should look like:
+
+```text
+Source:   Deploy from a branch
+Branch:   main
+Folder:   /docs
+```
+
+GitHub officially supports either the repository root or `/docs` as a branch-based Pages source. ([GitHub Docs][4])
+
+## Step 17: Wait for publication
+
+Wait up to about ten minutes, then refresh the Pages settings screen. GitHub notes that Pages changes can take several minutes to appear. ([GitHub Docs][5])
+
+You should eventually see:
+
+```text
+Your site is live at:
+https://aatayyab.github.io/WinMouseFix/
+```
+
+You may also see a **Visit site** button.
+
+## Step 18: Open the website
+
+Visit:
+
+```text
+https://aatayyab.github.io/WinMouseFix/
+```
+
+Confirm that you can see:
+
+* WinMouseFix logo
+* Product description
+* Features
+* Usage guide
+* System requirements
+* Download buttons
+* Brochure
+* Your contact information
+
+The application download button will open the Releases page after you publish the first release.
+
+---
+
+# Part 5 — Publish the compiled WinMouseFix download
+
+GitHub Releases are intended for software downloads, release notes, and binary files such as your compiled ZIP. ([GitHub Docs][6])
+
+## Step 19: Open Releases
+
+Return to:
+
+```text
+https://github.com/aatayyab/WinMouseFix
+```
+
+On the right side of the repository homepage, click:
+
+```text
+Releases
+```
+
+You may also open:
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases
+```
+
+## Step 20: Create the first release
+
+Click:
+
+```text
+Draft a new release
+```
+
+GitHub’s current documented release process starts from **Releases → Draft a new release**. ([GitHub Docs][7])
+
+## Step 21: Create the version tag
+
+Click:
+
+```text
+Choose a tag
+```
+
+Type:
+
+```text
+v1.0.1
+```
+
+Select:
+
+```text
+Create new tag: v1.0.1 on publish
+```
+
+Leave the target branch as:
+
+```text
+main
+```
+
+## Step 22: Enter the release title
+
+Use:
+
+```text
+WinMouseFix 1.0.1
+```
+
+## Step 23: Paste the release description
+
+Paste this:
+
+```markdown
+## WinMouseFix 1.0.1
+
+WinMouseFix corrects reversed mouse movement on a selected pointing device while leaving other mice and laptop touchpads unchanged.
+
+### Requirements
+
+- Windows 10 or Windows 11 x64
+- Microsoft .NET 8 Desktop Runtime x64
+
+### Features
+
+- Select the exact mouse that needs correction
+- Smooth selected-device correction mode
+- Independent left/right and up/down controls
+- Multiple correction modes
+- Windows notification-area operation
+- Emergency keyboard shortcuts
+
+### Safety shortcuts
+
+- Ctrl + Alt + M — enable or disable correction
+- Ctrl + Alt + End — close WinMouseFix immediately
+
+### Installation
+
+1. Download and extract the ZIP.
+2. Install Microsoft .NET 8 Desktop Runtime x64 if required.
+3. Place the extracted files in a permanent folder.
+4. Run WinMouseFix.exe.
+5. Select the reversed mouse and required axes.
+```
+
+## Step 24: Attach the compiled application ZIP
+
+On your computer, open the extracted GitHub package and then:
+
+```text
+release-upload
+```
+
+Locate:
+
+```text
+WinMouseFix-1.0.1-x64.zip
+```
+
+Drag that exact file into the release area labelled something similar to:
+
+```text
+Attach binaries by dropping them here or selecting them
+```
+
+Wait until uploading is complete.
+
+This ZIP contains the actual compiled `WinMouseFix.exe`.
+
+## Step 25: Check release settings
+
+Leave these unchecked unless you deliberately want them:
+
+```text
+Set as a pre-release
+Set as the latest release manually
+```
+
+GitHub will normally treat your first normal published release as the latest release.
+
+## Step 26: Publish
+
+Click:
+
+```text
+Publish release
+```
+
+Your release page should become:
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases/tag/v1.0.1
+```
+
+Your permanent latest-release address is:
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases/latest
+```
+
+GitHub documents `/releases/latest` as the stable link to the latest published release. ([GitHub Docs][8])
+
+---
+
+# Part 6 — Test the download
+
+## Step 27: Open the latest release
+
+Visit:
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases/latest
+```
+
+You should see:
+
+```text
+WinMouseFix 1.0.1
+```
+
+Under **Assets**, verify that this file appears:
+
+```text
+WinMouseFix-1.0.1-x64.zip
+```
+
+## Step 28: Download it yourself
+
+Click the ZIP under **Assets**.
+
+After downloading:
+
+1. Right-click it.
+2. Select **Extract All**.
+3. Open the extracted folder.
+
+Confirm these files appear:
+
+```text
+WinMouseFix.exe
+CHECK-DOTNET-8-DESKTOP-RUNTIME.cmd
+DOWNLOAD-DOTNET-8-DESKTOP-RUNTIME.url
+USER-INSTALLATION-GUIDE.txt
+SHA256.txt
+```
+
+## Step 29: Test the EXE
+
+Double-click:
+
+```text
+WinMouseFix.exe
+```
+
+Because this is the framework-dependent version, the computer must have:
+
+```text
+Microsoft .NET 8 Desktop Runtime x64
+```
+
+When it is missing, use:
+
+```text
+DOWNLOAD-DOTNET-8-DESKTOP-RUNTIME.url
+```
+
+or run:
+
+```text
+CHECK-DOTNET-8-DESKTOP-RUNTIME.cmd
+```
+
+## Step 30: Test the website button
+
+Return to:
+
+```text
+https://aatayyab.github.io/WinMouseFix/
+```
+
+Click:
+
+```text
+Download WinMouseFix
+```
+
+It should open:
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases/latest
+```
+
+---
+
+# Part 7 — Confirm the brochure
+
+Your brochure is included in two places:
+
+```text
+brochure
+docs/downloads
+```
+
+On the website:
+
+1. Look for the brochure image.
+2. Click the brochure download button.
+3. Confirm that the image opens or downloads.
+
+The repository itself also displays the brochure files under:
+
+```text
+brochure/
+```
+
+---
+
+# Part 8 — Test the responsive website
+
+Open:
+
+```text
+https://aatayyab.github.io/WinMouseFix/
+```
+
+Make the browser window narrow.
+
+Confirm that:
+
+* The desktop navigation changes to a menu button.
+* Text remains readable.
+* Feature cards move into fewer columns.
+* Download buttons fit within the screen.
+* Images shrink correctly.
+* No horizontal scrollbar appears.
+
+Also open the site on a phone when possible.
+
+---
+
+# Part 9 — Let other people suggest amendments
+
+Because your repository is public, other GitHub users can:
+
+1. Fork your repository.
+2. Modify their copy.
+3. Send you a pull request.
+
+Their changes cannot enter your official repository unless you approve and merge them.
+
+## Your main safety rule
+
+Accept proposed changes to readable source files such as:
+
+```text
+.cs
+.csproj
+.html
+.css
+.js
+.md
+```
+
+Be very cautious with files such as:
+
+```text
+.exe
+.dll
+.msi
+.zip
+```
+
+Do not replace your official executable with one supplied by a stranger. Review source-code amendments and compile your own official version.
+
+---
+
+# How to update WinMouseFix later
+
+Suppose you create version `1.0.2`.
+
+## Update the source files
+
+In GitHub:
+
+1. Open the appropriate source file.
+2. Click the pencil icon.
+3. Make or paste the amendment.
+4. Click **Commit changes**.
+
+For multiple files, use:
+
+```text
+Add file
+→ Upload files
+```
+
+## Publish the new application
+
+Create another Release:
+
+```text
+Tag: v1.0.2
+Title: WinMouseFix 1.0.2
+```
+
+Attach:
+
+```text
+WinMouseFix-1.0.2-x64.zip
+```
+
+Then publish it.
+
+Your website’s existing link:
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases/latest
+```
+
+will automatically open the newest release.
+
+---
+
+# Common problems
+
+## GitHub Pages shows a 404 error
+
+Check:
+
+```text
+Settings
+→ Pages
+```
+
+Confirm:
+
+```text
+Source: Deploy from a branch
+Branch: main
+Folder: /docs
+```
+
+Also confirm that this file exists:
+
+```text
+docs/index.html
+```
+
+GitHub says the entry file must be at the top level of the selected Pages source folder. ([GitHub Docs][5])
+
+Wait several minutes and try again.
+
+---
+
+## The website has no styling
+
+Confirm these files exist:
+
+```text
+docs/index.html
+docs/styles.css
+docs/script.js
+```
+
+Do not move them into different folders.
+
+---
+
+## Website images are missing
+
+Confirm:
+
+```text
+docs/assets/favicon.png
+docs/assets/winmousefix-logo.png
+docs/assets/winmousefix-brochure.png
+```
+
+GitHub Pages paths and capitalization must match the filenames used in `index.html`.
+
+---
+
+## The Download button says there is no release
+
+Confirm that you published rather than merely saved the release as a draft.
+
+Open:
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases
+```
+
+You should see:
+
+```text
+WinMouseFix 1.0.1
+```
+
+---
+
+## You uploaded only the outer ZIP
+
+The repository should not contain only:
+
+```text
+WinMouseFix_GitHub_Ready_aatayyab_WITH_COMPILED_EXE.zip
+```
+
+It should visibly contain:
+
+```text
+src
+docs
+brochure
+release-upload
+README.md
+```
+
+Delete the incorrectly uploaded outer ZIP and upload the extracted contents.
+
+---
+
+## GitHub refuses one of the files
+
+Upload the smaller groups separately:
+
+1. Root files
+2. `src`
+3. `docs`
+4. `brochure`
+5. `release-upload`
+
+Use:
+
+```text
+Add file
+→ Upload files
+```
+
+for each group.
+
+---
+
+# Your three final addresses
+
+## GitHub source repository
+
+```text
+https://github.com/aatayyab/WinMouseFix
+```
+
+## Public WinMouseFix website
+
+```text
+https://aatayyab.github.io/WinMouseFix/
+```
+
+## Latest official download
+
+```text
+https://github.com/aatayyab/WinMouseFix/releases/latest
+```
+
+The complete path is:
+
+```text
+Extract the prepared package
+        ↓
+Create the public WinMouseFix repository
+        ↓
+Upload all extracted files and folders
+        ↓
+Enable GitHub Pages from main /docs
+        ↓
+Create Release v1.0.1
+        ↓
+Attach release-upload/WinMouseFix-1.0.1-x64.zip
+        ↓
+Publish and test the website and download
+```
+
+[1]: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository?utm_source=chatgpt.com "Creating a new repository"
+[2]: https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository?utm_source=chatgpt.com "Adding a file to a repository"
+[3]: https://docs.github.com/en/get-started/start-your-journey/uploading-a-project-to-github?utm_source=chatgpt.com "Uploading a project to GitHub"
+[4]: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site?utm_source=chatgpt.com "Configuring a publishing source for your GitHub Pages site"
+[5]: https://docs.github.com/articles/creating-project-pages-manually?utm_source=chatgpt.com "Creating a GitHub Pages site"
+[6]: https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases?utm_source=chatgpt.com "About releases"
+[7]: https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository?utm_source=chatgpt.com "Managing releases in a repository"
+[8]: https://docs.github.com/en/repositories/releasing-projects-on-github/linking-to-releases?utm_source=chatgpt.com "Linking to releases - GitHub Docs"

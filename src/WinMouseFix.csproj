@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+    <AssemblyName>WinMouseFix</AssemblyName>
+    <RootNamespace>WinMouseFix</RootNamespace>
+    <Title>WinMouseFix</Title>
+    <Product>WinMouseFix</Product>
+    <Description>Selected-device inverse mouse correction utility for Windows 10 and Windows 11.</Description>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>WinMouseFix.ico</ApplicationIcon>
+  </PropertyGroup>
+</Project>

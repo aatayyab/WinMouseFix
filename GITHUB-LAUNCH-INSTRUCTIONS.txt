@@ -1,0 +1,75 @@
+WINMOUSEFIX — SIMPLE GITHUB LAUNCH INSTRUCTIONS
+
+A. CREATE THE REPOSITORY
+
+1. Sign in at github.com.
+2. Click the + button in the top-right corner.
+3. Click "New repository".
+4. Repository name: WinMouseFix
+5. Select "Public".
+6. Do NOT select "Add a README", because this package already contains one.
+7. Click "Create repository".
+
+B. UPLOAD THIS PACKAGE
+
+1. Open the extracted WinMouseFix_GitHub_Ready folder.
+2. On the empty GitHub repository page, click:
+   "uploading an existing file"
+3. Drag every file and folder from WinMouseFix_GitHub_Ready into the upload area.
+4. Wait for all files to finish uploading.
+5. At the bottom, click "Commit changes".
+
+C. INSERT YOUR GITHUB USERNAME
+
+1. In the GitHub repository, open:
+   docs/index.html
+2. Click the pencil icon to edit.
+3. Use Ctrl+H in your browser or manually replace every:
+   aatayyab
+   with your real GitHub username.
+4. Click "Commit changes".
+
+D. TURN ON THE WEBSITE
+
+1. Open the repository's "Settings".
+2. In the left menu, click "Pages".
+3. Under "Build and deployment":
+   Source: Deploy from a branch
+   Branch: main
+   Folder: /docs
+4. Click "Save".
+5. Wait a few minutes.
+
+Your website address will be:
+
+https://aatayyab.github.io/WinMouseFix/
+
+E. CREATE THE DOWNLOAD RELEASE
+
+1. Return to the main repository page.
+2. Click "Releases" on the right side.
+3. Click "Create a new release".
+4. Click "Choose a tag" and type:
+   v1.0.1
+5. Click "Create new tag".
+6. Release title:
+   WinMouseFix 1.0.1
+7. Drag this file into the release attachment area:
+   release-upload/WinMouseFix-1.0.1-x64.zip
+
+This ZIP now contains the actual compiled WinMouseFix.exe.
+8. Click "Publish release".
+
+Your website's Download buttons will now open the latest GitHub Release.
+
+F. LET OTHER PEOPLE SUGGEST AMENDMENTS
+
+You do not need to enable anything.
+
+Other people can click "Fork", modify the source, and send you a pull request.
+Their changes do not enter your official version unless you personally click "Merge".
+
+IMPORTANT SAFETY RULE
+
+Do not accept EXE or DLL files sent by strangers.
+Accept source-code changes only, review them, and build your own official release.

@@ -1,0 +1,87 @@
+WinMouseFix — Installation Guide for Users
+===========================================
+
+STEP 1 — CHECK WINDOWS TYPE
+---------------------------
+Open Settings > System > About and read "System type".
+
+Use:
+- WinMouseFix-x64.exe for a 64-bit Intel/AMD computer (most Windows 10/11 PCs).
+- WinMouseFix-x86.exe only for 32-bit Windows 10.
+- WinMouseFix-arm64.exe for a Windows ARM computer.
+
+STEP 2 — INSTALL MICROSOFT .NET 8 DESKTOP RUNTIME
+-------------------------------------------------
+Open the included shortcut:
+
+    DOWNLOAD-DOTNET-8-DESKTOP-RUNTIME.url
+
+Or visit Microsoft's official .NET 8 download page:
+
+    https://dotnet.microsoft.com/en-us/download/dotnet/8.0
+
+Find the section named ".NET Desktop Runtime".
+Download and install the Windows version matching your computer: x64, x86, or Arm64.
+
+Important:
+- Choose ".NET Desktop Runtime", not the SDK.
+- The SDK is needed only by developers who build the app.
+- The basic ".NET Runtime" alone is not enough for this Windows Forms application.
+
+STEP 3 — RUN THE CHECKER (OPTIONAL)
+-----------------------------------
+Double-click:
+
+    CHECK-DOTNET-8-DESKTOP-RUNTIME.cmd
+
+It reports whether a compatible .NET 8 Windows Desktop Runtime is installed.
+
+STEP 4 — PLACE THE APP IN A PERMANENT FOLDER
+---------------------------------------------
+Create a folder such as:
+
+    C:\WinMouseFix
+
+Copy WinMouseFix.exe into that folder. Do not leave it inside the ZIP file.
+
+STEP 5 — START WINMOUSEFIX
+--------------------------
+Double-click WinMouseFix.exe. Its icon appears near the Windows clock. You may need to click
+the small upward arrow to reveal hidden notification-area icons.
+
+STEP 6 — SELECT THE PROBLEM MOUSE
+---------------------------------
+1. Right-click the WinMouseFix tray icon.
+2. Choose "Show detected pointing devices" to review the devices.
+3. Choose "Select mouse to fix...".
+4. Select the mouse with reversed movement.
+
+STEP 7 — SELECT THE CORRECTION
+------------------------------
+Keep "Selected-device smooth mode (recommended)" selected.
+Enable:
+- Fix left/right axis, when horizontal movement is reversed.
+- Fix up/down axis, when vertical movement is reversed.
+
+STEP 8 — TEST SAFELY
+--------------------
+Test the selected mouse, any second mouse, and the touchpad separately.
+Do not enable Start with Windows until all devices behave correctly.
+
+Emergency controls:
+
+    Ctrl + Alt + M       Disable or enable correction
+    Ctrl + Alt + End     Exit WinMouseFix immediately
+
+STEP 9 — START AUTOMATICALLY (OPTIONAL)
+---------------------------------------
+After successful testing, right-click the tray icon and select "Start with Windows".
+Do not move or rename WinMouseFix.exe after enabling this option.
+
+UNINSTALL
+---------
+1. Right-click the tray icon and turn off "Start with Windows".
+2. Choose Exit.
+3. Delete WinMouseFix.exe and its folder.
+4. Optional: delete %APPDATA%\WinMouseFix to remove saved settings.
+5. The Microsoft .NET Desktop Runtime may remain installed because other applications may use it.
